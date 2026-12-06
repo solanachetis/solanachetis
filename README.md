@@ -20,7 +20,7 @@ Building apps, developer tools, and community resources for the **Solana Seeker*
 
 ### Community & Coverage
 
-- **[Seekers de France](https://solanachetis.github.io)** ([`solanachetis.github.io`](https://github.com/solanachetis/solanachetis.github.io)) — Unofficial French-language guide and news hub for Solana Seeker users.
+- **[Seekers de France](https://seekerdefrance.com)** ([`solanachetis.github.io`](https://github.com/solanachetis/solanachetis.github.io)) — Unofficial French-language guide and news hub for Solana Seeker users.
 - **X / Twitter** — [@SolanaChetis](https://x.com/SolanaChetis) (Solana & Seeker news, fact-checking, and plain-language explainers in FR & EN).
 
 ---
