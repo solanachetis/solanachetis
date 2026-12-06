@@ -1,16 +1,28 @@
-## Hi there 👋
+# SolanaChetis
 
-<!--
-**solanachetis/solanachetis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building apps, developer tools, and community resources for the **Solana Seeker** (Solana Mobile).
 
-Here are some ideas to get you started:
+> All projects listed below are independent community work and are not affiliated with or endorsed by Solana Mobile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Apps & Security
+
+- **[Imprint](https://imprintproof.app)** ([`imprint-verify`](https://github.com/solanachetis/imprint-verify)) — Photos you can prove are real: signed by the Seeker's hardware secure element with sensor data and anchored on Solana, verifiable in any browser.
+- **[Seeker Wallet Guard](https://github.com/solanachetis/seeker-wallet-guard)** — Inspect and revoke SPL Token / Token-2022 spending permissions and review transactions before signing (Flutter / Android).
+- **[Seeker Brief Agent](https://github.com/solanachetis/seeker-brief-agent)** — Seeker mobile wallet companion with live Solana Weather, `.skr` / SGT identity, Jupiter Swap Guard, and AI morning briefs (Next.js / Cloudflare Workers / Android WebShell).
+- **[DealSeeker Shop](https://dealseekershop.app)** — Solana Seeker Web3 deals app *(in development)*.
+
+### Developer Tooling
+
+- **[`codama-kotlin`](https://github.com/solanachetis/codama-kotlin)** — Prototype Codama-to-Kotlin client generator on top of `web3-solana` (SPL Token 28/28 instructions verified byte-for-byte against the JS client, v1 transactions / SIMD-0385).
+- **[`seeker-connect-flutter`](https://github.com/solanachetis/seeker-connect-flutter)** — Community Flutter plugin wrapping the official Seeker Connect Android SDK for one-tap *"Connect with Seeker"* flows with MWA fallback.
+
+### Community & Coverage
+
+- **[Seekers de France](https://solanachetis.github.io)** ([`solanachetis.github.io`](https://github.com/solanachetis/solanachetis.github.io)) — Unofficial French-language guide and news hub for Solana Seeker users.
+- **X / Twitter** — [@SolanaChetis](https://x.com/SolanaChetis) (Solana & Seeker news, fact-checking, and plain-language explainers in FR & EN).
+
+---
+
+**Stack:** Kotlin · Dart / Flutter · TypeScript · Next.js · Cloudflare Workers · Solana Mobile (MWA 2.0, Seeker Connect, Token-2022, `.skr`)
