@@ -8,9 +8,9 @@ Building apps, developer tools, and community resources for the **Solana Seeker*
 
 ### Apps & Security
 
+- **[Serein](https://serein.men)** ([`serein-wallet`](https://github.com/solanachetis/serein-wallet)) — A calm Solana wallet for the Seeker: checks every token with CoinGecko onchain data before you touch it, simulates each transaction before you sign, and signs through Seed Vault (Kotlin / Jetpack Compose).
 - **[Imprint](https://imprintproof.app)** ([`imprint-verify`](https://github.com/solanachetis/imprint-verify)) — Photos you can prove are real: signed by the Seeker's hardware secure element with sensor data and anchored on Solana, verifiable in any browser.
 - **[Seeker Wallet Guard](https://github.com/solanachetis/seeker-wallet-guard)** — Inspect and revoke SPL Token / Token-2022 spending permissions and review transactions before signing (Flutter / Android).
-- **[Seeker Brief Agent](https://github.com/solanachetis/seeker-brief-agent)** — Seeker mobile wallet companion with live Solana Weather, `.skr` / SGT identity, Jupiter Swap Guard, and AI morning briefs (Next.js / Cloudflare Workers / Android WebShell).
 - **[DealSeeker Shop](https://dealseekershop.app)** — Solana Seeker Web3 deals app *(in development)*.
 
 ### Developer Tooling
