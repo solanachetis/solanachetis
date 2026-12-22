@@ -15,6 +15,7 @@ Building apps, developer tools, and community resources for the **Solana Seeker*
 
 ### Developer Tooling
 
+- **[`seeker-preflight`](https://github.com/solanachetis/seeker-preflight)** — Zero-dependency Node.js CLI to run pre-submission checks before submitting to the Solana dApp Store (APK basics & release certificate metadata, HTTPS legal pages, and exposed publishing secrets).
 - **[`solana-explain`](https://github.com/solanachetis/solana-explain)** — Open-source Kotlin library (Android Compose + JVM) that translates Solana transactions into plain English & French before the wallet opens, with `INFO` / `UNCHECKED` / `WARNING` / `DANGER` levels and a ready-made Mobile Wallet Adapter sheet.
 - **[`codama-kotlin`](https://github.com/solanachetis/codama-kotlin)** — Prototype Codama-to-Kotlin client generator on top of `web3-solana` (SPL Token 28/28 instructions verified byte-for-byte against the JS client, v1 transactions / SIMD-0385).
 - **[`seeker-connect-flutter`](https://github.com/solanachetis/seeker-connect-flutter)** — Community Flutter plugin wrapping the official Seeker Connect Android SDK for one-tap *"Connect with Seeker"* flows with MWA fallback.
